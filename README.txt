@@ -1,4 +1,18 @@
-INDIA – CLIMATE MASTERY
-Upload index.html, app.js, content.js, climate-map.svg and blank-map.svg to the root of a GitHub Pages repository. Enable Pages from main / root. Do not upload PIN-Liste.csv if you want to avoid publishing the list (PINs are still visible in the client code and are not secure authentication).
-23 student numbers using the original Reading Mastery PINs. Progress, answers and notes are stored only in localStorage on the same browser/device. No server, no teacher dashboard, no automatic grading of written work. All units remain accessible for revision. Final product is submitted separately via IServ.
-Map is an original schematic teaching sketch, not a geographically accurate map; replace with a verified map before using for formal cartographic assessment. Climate region categories are simplified. Suggested references for teacher verification: India Meteorological Department https://mausam.imd.gov.in/ ; IPCC AR6 WGII Asia https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-10/ ; Australian Bureau of Meteorology https://www.bom.gov.au/ . Sources have not been independently checked in this build.
+India Climate Mastery V1.3 – IServ materials
+Upload index.html, app.js and content.js plus A3-Template.html (and existing SVG files if desired). Existing PINs and local storage key unchanged.
+Create IServ folder: India – Climate Mastery – Materials
+Materials (teacher supplies files; not included):
+M02 – India’s Climate Diversity
+M01 – India’s Climate Zones
+M05 – India’s Seasons
+M03 – Summer and Winter Monsoon
+M04 – The Rain Shadow Effect
+M06 – Agricultural Products of India
+M07 – Agricultural Regions of India
+M08 – Regional Effects of Climate Change
+M09 – Adaptation Strategies
+M10 – Example Infographic
+M01 – India’s Climate Zones; M11 – Blank Map of India
+M12 – Example Timeline
+M13 – Example of Visualising Information
+M14 – Cause and Effect
