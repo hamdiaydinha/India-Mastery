@@ -25,7 +25,7 @@ function load(){state=blank();updatedAt=null;exportedAt=null;storageOK=true;
  }catch(e){storageOK=false;console.warn('Cannot load progress',e)}
 }
 function save(touch=true){if(!student)return;if(touch||!updatedAt)updatedAt=new Date().toISOString();try{localStorage.setItem(key(),JSON.stringify(envelope()));storageOK=true}catch{storageOK=false}updateSaveStatus()}
-function login(){let n=Number($('number').value);if(!Number.isInteger(n)||n<1||n>pins.length||$('pin').value!==pins[n-1]){$('loginmsg').textContent='Check your number and PIN.';return}student=n;load();$('loginmsg').textContent='';$('pin').value='';$('login').classList.add('hidden');$('app').classList.remove('hidden');$('who').textContent='Student '+n;report('');updateSaveStatus();render(0)}
+function login()let n=pins.indexOf($('pin').value)+1;if(!Number.isInteger(n)||n<1||n>pins.length||$('pin').value!==pins[n-1]){$('loginmsg').textContent='Check your number and PIN.';return}student=n;load();$('loginmsg').textContent='';$('pin').value='';$('login').classList.add('hidden');$('app').classList.remove('hidden');$('who').textContent='Student '+n;report('');updateSaveStatus();render(0)}
 $('enter').onclick=login;$('pin').onkeydown=e=>{if(e.key==='Enter')login()};
 function fileName(){return 'India_Climate_Student'+String(student).padStart(2,'0')+'.json'}
 function fileText(){return JSON.stringify(envelope(),null,2)}
